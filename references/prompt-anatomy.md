@@ -203,6 +203,7 @@ then back to normal speed
 | 字幕 | `` | `` |
 
 - 对白只能用用户原话，一个字都不能编。
+- Seedance 原生音频的五层写法、2.0/2.5 的时间戳与参考音频，见 references/model-guides.md 的 Seedance 一节。
 - 每个说话的人给一行声音描述 + 语种：`The woman says in a soft, tired voice, {Wait for me.} Only the woman speaks.`
 - 没有对白的片段不要写对白栏，空着。
 
