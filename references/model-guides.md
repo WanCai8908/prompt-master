@@ -133,7 +133,9 @@ cold blue light from the lighthouse sweeping across the scene,
 cinematic, muted colors, 35mm lens, eye level, medium shot --ar 16:9 --style raw
 ```
 
-## Nano Banana / Gemini 图像（图片编辑与生成）
+## Nano Banana 3 / Gemini 图像（图片编辑与生成）
+
+**现在默认是 Nano Banana 3**：2026 年 12 月 8 日发布（模型名 `gemini-nano-banana-3`），Gemini 生图入口的默认模型。下面的基础写法和 Pro 进阶继续适用，3 新增的控制能力见本节末尾“Nano Banana 3 新能力”。
 
 **适合**：改图、修图、多图融合、换背景、换服装、保持人物一致出一组图。
 
@@ -191,6 +193,46 @@ flat illustration style, generous negative space
 - 一次改太多处：改脸又换背景又换衣服，拆成几步做。
 - 描述和图矛盾：图里是短发，文字写长发，结果不可控。
 - 文字不写全：招牌、标签、海报上的字不写出来，模型会自己编乱码。
+
+### Nano Banana 3 新能力（2026-12-08 发布）
+
+3 最大的变化是控制：以前改一处常常整张图跟着变，3 可以只动你指的那一处。
+
+**1. 点改一个物体**：在图上点一下要改的物体，或者画个圈圈住它，再写改成什么。改完只动那一块，其他地方原样不动。写法是“改什么 + 改成什么 + 保留什么”：
+
+```text
+Make the bicycle's frame deep red #C0392B. Keep everything else exactly the same.
+```
+
+**2. 拆图层**：一句话把一张平图拆成几层——背景、物体、文字各一层，拆完每层单独改、单独用：
+
+```text
+Split this image into layers: background, the teapot, and the text.
+```
+
+**3. 颜色和字体写死**：颜色直接给色值（`#E67E22` 这种），字体直接点名。招牌、海报、包装上的字和色，写死才不会跑偏：
+
+```text
+Change the shop sign to warm orange #E67E22, in a bold rounded sans-serif font.
+Keep the storefront, the awning, and the street exactly the same.
+```
+
+**4. 透明背景**：要贴纸、图标、抠图素材，直接说“去掉背景，留透明底”，不要让模型自己画棋盘格假透明：
+
+```text
+Remove the background and make it transparent. Keep only the ceramic mug.
+```
+
+**5. 存自己的风格，用 @ 调用**：上传 2–3 张参考图，定好品牌色和字体，起个名字（比如 `mystyle`），以后任何提示词里写 `@mystyle` 就套上这套风格，不用每回重写。
+
+**其他**：出图最高到 8K（1K/2K 原生，4K/8K 是放大）；参考图一次最多 14 张（和 Pro 一样）；多轮改图记得上一轮的结果，追改比从头写稳。Gemini 网页版免费能用（还在陆续开放，有的账号暂时还没见到）；走 API 是付费档，约 $0.034/张（1K，2026-12-09 查到的价，以官方定价为准）。
+
+**忌讳**（补充）：
+
+- 没见到 3 先别急：2026 年 12 月 8 日发布后陆续开放，有的账号晚几天才有；看不到新功能先确认账号有没有轮到，不是写法问题。
+- 圈选了物体却不写“保留什么”：不写保留，模型可能顺手把周围也改了。
+- 透明底写成 JPEG：要透明底就出 PNG，JPEG 没有透明通道。
+- 色值只写颜色名：`orange` 每个人理解不一样，`#E67E22` 才锁得死。
 
 ## Veo 3.1 / Gemini Omni（视频）
 
