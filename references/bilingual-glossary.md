@@ -65,6 +65,18 @@
 | 急速变焦 | crash zoom |
 | 焦点转移 | rack focus |
 | 动作匹配 | match on action |
+| 缓推 / 快推 | slow push-in / fast push-in |
+| 后拉 | pull back / dolly out |
+| 横摇扫过 | pan across |
+| 甩镜 | whip pan |
+| 升起俯瞰 | crane up to overlook |
+| 低角度仰拍 | low-angle shot looking up |
+| 环绕半圈 | orbit half a circle |
+| 一镜到底 | one continuous take / oner |
+| 主观视角 | POV shot |
+| 希区柯克变焦 | dolly zoom / Vertigo effect |
+| 定妆 / 定景 / 定格 | appearance lock / scene lock / first-frame lock |
+| 定动 / 定镜 / 定声 | motion lock / camera lock / sound lock |
 
 ※ 景别、焦段、角度是一套几何：远景配广角，特写配长焦；中文说“拉近镜头”要分清是推近（push-in）还是变焦（zoom in），意思不一样。
 

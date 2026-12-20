@@ -84,11 +84,11 @@ prompt-master/
 ├── references/
 │   ├── prompt-anatomy.md      提示词结构拆解：图片九维、视频七维、负向词表、六个万能模板、七个新场景
 │   ├── image-reverse-prompt.md   识图反推检查清单：九维逐项“看什么、怎么写”、画面内文字处理、表述模板、常见坑、视频反推、交付自检表
-│   ├── model-guides.md        各模型写法与忌讳：12 个模型 + 中英取舍总表 + 转译要点
+│   ├── model-guides.md        各模型写法与忌讳：13 个模型（含 Lyria 4 音乐） + 中英取舍总表 + 转译要点
 │   ├── optimization-checklist.md   优化检查清单：9 项快查 + 8 类细查（含中英专项检查）+ 对照表
 │   └── bilingual-glossary.md  中英对照核心词表：画面、镜头、光线、风格、动作、情感、场景、音频、文案、代码
 ├── examples/
-│   └── sample-prompts.md      8 个完整例子（中英对照）：图片生成、图片优化对比、视频生成、营销文案、电商主图、Agent 指令、识图反推 ×2
+│   └── sample-prompts.md      13 个完整例子（中英对照）：图片生成、图片优化对比、视频生成、营销文案、电商主图、Agent 指令、识图反推 ×2、街拍模板
 └── scripts/
     └── check_prompt.py        小工具：检查提示词长度、维度覆盖、模糊词、否定词、画面内文字语言、语言混用、翻译腔
 ```

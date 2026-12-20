@@ -1,6 +1,6 @@
 # 提示词示例（sample-prompts）
 
-八个完整例子，都能直接拿去用。每个例子都有英文版和中文版，意思一致，措辞按各自语言的习惯写，不逐句对译。中文说明只写给人看，不放进提示词正文。
+十三个完整例子，都能直接拿去用。每个例子都有英文版和中文版，意思一致，措辞按各自语言的习惯写，不逐句对译。中文说明只写给人看，不放进提示词正文。
 
 ---
 
@@ -453,3 +453,201 @@ quiet dawn mood, vast and still, highly detailed, sharp focus
 - “湖面一半金色一半青蓝”是最关键的光线描述，写进了提示词正文，不是只写“日出很美”。
 - 否定词里加了 `people, buildings, boats`：原图里没有人、建筑、船，复现时最容易被模型“顺手补上”，所以放进负向栏；这三个是画面通病类以外的“图里没有的东西”，按反推的规矩，只在这种“模型爱补”的情况下才放进负向，平时不放。
 
+
+---
+
+## 例 9：视频生成——街拍（定妆+定景分工，10 秒竖屏）
+
+**用户原话**：“想拍一条街拍视频，女生抱着向日葵走在梧桐街道上，晨光，竖屏。”
+
+**思路**：参考图 1 定妆、参考图 2 定景；跟拍→缓推→后拉一条情绪线；声音和禁止项收尾声明。写法见 model-guides「视频总纲」。
+
+**给模型用的提示词**（中文版，中文友好的模型直接用）：
+
+```text
+参考图 1 的女生形象作为主体（定妆），穿米白色风衣，
+场景参考图 2 的梧桐街道（定景）。
+0–3秒：中景跟拍，她抱着一束向日葵从画面左侧走入，晨光从树叶间漏下来，
+脚步轻快，风衣下摆被风掀起一角。
+3–7秒：镜头缓推到中近景，她低头闻花，忽然笑起来，抬眼看向镜头，
+发丝被风吹到脸颊边，她抬手别到耳后。
+7–10秒：镜头后拉成全景，她转身继续往前走，梧桐影子在地面晃动，
+画面停在她回头挥手的瞬间。
+声音：清晨街道环境音，远处自行车铃，轻快的木吉他背景音乐。
+风格：9:16 竖屏，胶片暖色调，自然光。禁止字幕和水印。
+```
+
+**给模型用的提示词**（英文版，可直接粘贴）：
+
+```text
+The girl in reference image 1 is the subject (appearance lock), wearing a cream trench coat.
+The plane-tree street in reference image 2 is the setting (scene lock).
+0-3s: Medium tracking shot. She walks in from frame left holding sunflowers,
+morning light leaking through the leaves, light steps, coat hem lifted by wind.
+3-7s: Slow push-in to medium close-up. She smells the flowers, smiles,
+looks up at the camera, tucks wind-blown hair behind her ear.
+7-10s: Pull back to wide shot. She walks on, tree shadows swaying on the ground,
+ending on her turning back to wave.
+Sound: quiet morning street ambience, a distant bicycle bell, light acoustic guitar.
+Style: 9:16 vertical, warm film tones, natural light. No subtitles, no watermark.
+```
+
+**说明**：
+
+- 两张图各管一件事，传了几份点几份名。
+- 每段一个镜头指令，时间首尾相接不留空档。
+
+---
+
+## 例 10：视频生成——产品广告（首帧定格+环绕，15 秒横屏）
+
+**用户原话**：“给保温杯做一条冬日广告，15 秒，要有热气和品牌字。”
+
+**思路**：参考图 1 定妆锁产品外观，参考图 2 定格+定景锁开场；环绕展示，结尾品牌字定格。
+
+**给模型用的提示词**（中文版）：
+
+```text
+参考图 1 的保温杯作为产品主体（定妆），外观细节严格照它，
+参考图 2 作为首帧的桌面场景（定格+定景）。
+0–3秒：特写，杯身凝着细密水珠，一只手把杯子轻轻放在原木桌面上，
+镜头缓推，杯盖上的品牌字清晰可见。
+3–8秒：环绕半圈展示杯身弧线与磨砂质感，背景虚化成暖色光斑，
+一缕热气从杯口缓缓升起。
+8–12秒：中景，女生端起杯子喝了一口，满足地眯起眼睛，
+窗外是下雪的街道，室内外冷暖对比。
+12–15秒：回到产品特写定格，热气在画面上方凝成一行中文小字「冬天，喝口热的」。
+声音：放杯子的轻响、倒水声、室内壁炉噼啪声，温暖的钢琴背景音乐。
+风格：16:9，广告级布光，浅景深。禁止多余文字和水印。
+```
+
+**给模型用的提示词**（英文版）：
+
+```text
+The thermos in reference image 1 is the product (appearance lock), match its details exactly.
+Reference image 2 is the opening tabletop scene (first-frame and scene lock).
+0-3s: Close-up, fine condensation on the cup, a hand sets it on a wooden table,
+slow push-in, brand lettering on the lid clearly readable.
+3-8s: Orbit half a circle showing the matte curve, warm bokeh background,
+a wisp of steam rising from the mouth.
+8-12s: Medium shot, a girl drinks and squints with satisfaction,
+snowy street outside the window, warm-cool contrast.
+12-15s: Back to product close-up, steam forms one line of Chinese text above: 「冬天，喝口热的」.
+Sound: soft clink, pouring water, fireplace crackle, warm piano.
+Style: 16:9, commercial lighting, shallow depth of field. No extra text, no watermark.
+```
+
+**说明**：
+
+- 产品外观靠图锁，不靠形容词；画面文字全中文。
+- 一份素材兼两个活（定格+定景）要写明。
+
+---
+
+## 例 11：视频生成——短剧对白（固定机位，15 秒竖屏）
+
+**用户原话**：“老式理发店，父女梗，靠台词反转，竖屏。”
+
+**思路**：固定机位保一致性，对白分段写、语气写进提示词，全程不切镜。
+
+**给模型用的提示词**（中文版）：
+
+```text
+参考图 1 的中年男人形象（定妆），参考图 2 的老式理发店场景（定景），
+全程固定机位中景，不要切镜。
+0–5秒：男人坐在理发椅上，围布系好，望着镜子里的自己，轻声说：
+「师傅，剪短点，下午要去见个重要的人。」
+5–10秒：理发师的手停在半空，从镜子里看他，笑着问：
+「二十年没见你这么紧张了，相亲啊？」
+10–15秒：男人耳根发红，低头笑出声，又抬头认真地说：
+「我女儿，第一次带男朋友回家。」
+声音：推剪的嗡嗡声、老式收音机里的评弹、两人自然对话，
+结尾音乐轻轻进来。风格：9:16，生活流暖色调，真实质感。禁止字幕。
+```
+
+**给模型用的提示词**（英文版，对白保留中文原话）：
+
+```text
+The middle-aged man in reference image 1 (appearance lock),
+the old barbershop in reference image 2 (scene lock).
+Locked-off medium shot throughout, no cuts.
+0-5s: He sits caped in the barber chair, looking at himself in the mirror, says softly in Mandarin:
+「师傅，剪短点，下午要去见个重要的人。」
+5-10s: The barber's hand stops mid-air, smiling at him in the mirror, asks:
+「二十年没见你这么紧张了，相亲啊？」
+10-15s: His ears redden, he laughs, then says seriously:
+「我女儿，第一次带男朋友回家。」
+Sound: clipper hum, pingtan opera on an old radio, natural dialogue,
+music easing in at the end. Style: 9:16, warm slice-of-life tones. No subtitles.
+```
+
+**说明**：
+
+- 对白只用原话，一段一个人说，语气写清。
+- 固定机位是对白戏保一致性最稳的选法。
+
+---
+
+## 例 12：视频生成——风光卡点（多图+音频定声，15 秒横屏）
+
+**用户原话**：“五张风光图配一段鼓点音乐，踩着拍子切。”
+
+**思路**：音频派定声的活，只锁顺序和节拍，景别光影留呼吸。
+
+**给模型用的提示词**（中文版）：
+
+```text
+五张风光参考图依次出场，节奏参考所附音频的鼓点（定声），
+画面在重拍处切换，可根据音乐自行调整每张图的景别与光影。
+顺序：雪山日出全景缓推，云海翻涌延时，湖面倒影横摇，
+草原上马群奔跑跟拍，最后星空下帐篷亮起一盏暖灯，镜头升起俯瞰。
+声音：以所附音频为背景音乐，加入风声、马蹄声、湖水轻拍声，
+与节拍贴合。风格：16:9，通透高饱和，纪录片质感。禁止文字和水印。
+```
+
+**给模型用的提示词**（英文版）：
+
+```text
+Five landscape reference images appear in order, cutting on the downbeats
+of the attached audio (sound lock). Framing and light may adapt to the music.
+Order: snowy peak sunrise wide shot slow push-in, sea of clouds time-lapse,
+lake reflection pan, horses galloping across grassland tracking shot,
+finally a tent lamp glowing under the stars, camera rising to overlook.
+Sound: attached audio as music, plus wind, hooves, gentle lake water, on beat.
+Style: 16:9, clear saturated colors, documentary feel. No text, no watermark.
+```
+
+**说明**：
+
+- 卡点只锁顺序和节拍，构图全锁死就机械了。
+- 素材数量先查 model-guides 速查表上限。
+
+## 例 13：图片生成——ins 风超模全身街拍（填空模板，换城复用）
+
+**这例练什么**：比例量化写死，不靠形容词赌。骨架四段，每段只管一件事：机位比例 → 人物 → 穿搭显高 → 背景胶片。换城市、季节、穿搭只换变量，骨架不动。实测于 Muse Image 2（香港中环、首尔汉南洞两条都稳）。
+
+**为什么稳**：
+
+1. **机位与比例先行**：3:4 竖屏 + 膝盖高度低机位仰拍 + 脚贴画面底边 + 头顶克制留白，再给身高与下半身占比（女 65%+ / 男 60%+）。比例是数字写死的，不是靠「大长腿」赌。
+2. **人物段**：年龄气质 → 身材比例（小脸、短上身、高腰线）→ 五官逐项 → 皮肤保留真实纹理去塑料感 → 发型 → 抓拍瞬间（迈步前腿伸直、回眸/侧头、松弛淡笑）。是行进中一瞬，不是站桩摆拍。
+3. **穿搭段**：核心是「上短下高腰」——超短外套衣摆卡肋骨下缘/自然腰线、敞开露腰线，内搭扎进或短打底，下装超高腰，鞋顺着腿线延伸。每件写材质+版型+长度落点，不写品牌。
+4. **背景胶片段**：具体街区 + 标志元素 + 时段光线 + 35mm 胶片色调 + 浅景深虚化。背景全虚化，主体永远最锐。招牌文字不用指定内容，模型按街区语境自己生成（实测中文、韩文招牌都写对了）。
+
+**填空模板**（中文版，给中文友好模型；英文版按同骨架直译结构即可）：
+
+```text
+一张极具真实感的[城市街区] ins 风格超模全身随拍，3:4 竖屏构图。极低的膝盖高度机位略微向上仰拍，人物脚穿的[鞋]紧贴画面最底端边缘，头顶保留克制适度的留白，自然呈现[身高]顶级[男模/女模]的九头身挺拔比例。
+
+画面主体是一位[年龄]左右的[气质定位]，黄金身材比例：精致小脸、上半身纤细短小、腰线极高、双腿笔直修长，下半身视觉占比超过[60/65]%。[五官逐项：脸型下颌线、眼睛眼神光、眉形、鼻梁、唇色]，皮肤通透保留真实细腻纹理，毫无磨皮塑料感；[发型]随[风]轻拂。抓拍[在街区自然迈步/向镜头斜前方走来]的瞬间，前腿完全伸直向前探出，[手部动作：插兜/拿咖啡/拿手机]，[回眸/侧头]望向镜头露出松弛自信的淡笑。
+
+穿搭采用"上短下高腰"显高逻辑：外穿衣摆严格卡在[肋骨下缘/自然腰线]的超短款[材质外套]（敞开穿，清晰露出高腰线），内搭[短打底/扎进裤腰的针织]，下身超高腰[下装，写清腰头位置与长度]，搭配[延伸腿部线条的鞋，写跟高/底厚]；[配饰一两件：包/表/耳圈]。
+
+背景是[时段]的真实[街区]街景：[地面质感与反光/落叶]、远处虚化的[城市标志元素两三样]、[招牌/建筑/植被]。[光线如何打在脸和发丝上，与环境色形成什么对比]。35mm 胶片相机低机位实拍，[胶片型号或色调]，细微真实胶片颗粒，浅景深背景自然虚化，彻底摆脱 AI 塑料感，宛如顶级时尚博主的日常街拍。
+```
+
+**可换变量**（骨架不动）：城市街区（上海武康路、东京表参道、巴黎玛黑区、纽约 SoHo，换标志元素与招牌语言）；时段光线（蓝调黄昏冷暖对比、午后斜阳金边、雨夜霓虹地面反光、清晨薄雾柔光）；季节穿搭（只守「上短下高腰+鞋延伸腿线」，单品随季节换）。
+
+**说明**：
+
+- 鞋类细节最容易被模型简化：实测「黑色尖头 6.5 厘米细跟短靴」出成了高跟鞋，靴筒没了。要保靴型，把「短靴靴筒包住脚踝」单独强调一句。
+- 画面内文字只用一种语言，跟街区走，不要中英混排。

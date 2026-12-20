@@ -84,11 +84,11 @@ prompt-master/
 ├── references/
 │   ├── prompt-anatomy.md      Prompt anatomy: image 9 dimensions, video 7 dimensions, negative-word list, six universal templates, seven new scenarios
 │   ├── image-reverse-prompt.md   Reverse-prompt checklist: what to look at and how to write it, dimension by dimension; on-image text handling, phrasing templates, common pitfalls, video reverse-prompting, delivery checklist
-│   ├── model-guides.md        Per-model writing and taboos: 12 models + Chinese/English choice table + transliteration notes
+│   ├── model-guides.md        Per-model writing and taboos: 13 models (incl. Lyria 4 music) + Chinese/English choice table + transliteration notes
 │   ├── optimization-checklist.md   Optimization checklist: 9-item quick check + 8 deep-check categories (incl. Chinese/English checks) + comparison tables
 │   └── bilingual-glossary.md  Bilingual core glossary: visuals, lenses, lighting, styles, motion, emotions, scenes, audio, copy, code
 ├── examples/
-│   └── sample-prompts.md      8 full examples (Chinese/English): image generation, image optimization before/after, video generation, marketing copy, e-commerce hero image, Agent instruction, reverse-prompt ×2
+│   └── sample-prompts.md      13 full examples (Chinese/English): image generation, image optimization before/after, video generation, marketing copy, e-commerce hero image, Agent instruction, reverse-prompt ×2, street-style template
 └── scripts/
     └── check_prompt.py        Tool: checks a prompt's length, dimension coverage, vague words, negative words, on-image text language, language mixing, translationese
 ```
