@@ -110,3 +110,7 @@ This skill uses the open SKILL.md standard (donated to the Linux Foundation on 2
 ## Originality
 
 All content in this skill is original writing. The methodology comes from public model usage experience and hands-on practice; every example prompt is newly written. Nothing is copied or reposted from any other skill or tutorial.
+
+## License
+
+MIT
